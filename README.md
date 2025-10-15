@@ -14,8 +14,8 @@ Dự án này được tạo nhằm mục đích học tập, trình diễn kỹ
 
 ## 🧱 Công nghệ sử dụng
 
-| Công nghệ | Mô tả |
-|------------|--------|
+| Công nghệ | 
+|------------|
 | **HTML5** | 
 | **CSS3** | 
 | **JavaScript (ES6)** |
@@ -24,13 +24,13 @@ Dự án này được tạo nhằm mục đích học tập, trình diễn kỹ
 ---
 
 ## 📂 Cấu trúc thư mục
-handheld-calculator/
-├── src/
-│ ├── index.html
-│ ├── style.css
-│ └── script.js
-├── Dockerfile
-└── README.md
+handheld-calculator/ 
+├── src/ 
+│ ├── index.html 
+│ ├── style.css 
+│ └── script.js 
+├── Dockerfile 
+└── README.md 
 
 ## 🧩 Cách chạy dự án
 # Bước 1: Build image
@@ -45,20 +45,14 @@ start http://localhost:8080
 
 
 🧑‍💻 Tác giả
-
 👤 Ngô Châu Nhật Linh
 📧 Email: linh01695025829@gmail.com
-
 🌐 GitHub: @nhlinh-0710
 
+
 ⭐ Góp ý & Đóng góp
-
 Nếu bạn muốn đóng góp tính năng mới (như thêm phép tính nâng cao, chế độ khoa học, giao diện tối,...):
-
 Fork repo
-
 Tạo nhánh mới: feature/ten-tinh-nang
-
 Commit & push thay đổi
-
 Tạo Pull Request
